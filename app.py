@@ -105,6 +105,6 @@ if __name__ == "__main__":
     import uvicorn
 
     host = "0.0.0.0"
-    port = 8000
+    port = 10000
     print(f"Starting Facial Emotion Detection app on http://{host}:{port}")
     uvicorn.run("app:app", host=host, port=port, reload=True)

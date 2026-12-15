@@ -1,4 +1,5 @@
 ultralytics
 fastapi
+python-multipart
 uvicorn
 -e .
