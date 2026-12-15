@@ -102,9 +102,16 @@ async def detect_webcam(payload: WebcamPayload):
 
 
 if __name__ == "__main__":
+    import os
     import uvicorn
 
     host = "0.0.0.0"
-    port = 10000
+    port = int(os.environ.get("PORT", 10000))
+
     print(f"Starting Facial Emotion Detection app on http://{host}:{port}")
-    uvicorn.run("app:app", host=host, port=port, reload=True)
+
+    uvicorn.run(
+        app,
+        host=host,
+        port=port
+    )
